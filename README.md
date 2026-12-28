@@ -1,0 +1,1 @@
+RUFFS Android APK releases. The latest APK is attached to the newest release.
